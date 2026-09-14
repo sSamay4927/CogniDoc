@@ -1,0 +1,27 @@
+{
+  "name": "@docintel/worker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --loader ts-node/esm src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "bullmq": "^5.7.8",
+    "ioredis": "^5.4.1",
+    "pdf-parse": "^1.1.1",
+    "ai": "^3.1.12",
+    "@ai-sdk/google": "^0.0.12",
+    "zod": "^3.22.4",
+    "js-tiktoken": "^1.0.11",
+    "dotenv": "^16.4.5",
+    "@docintel/shared": "*",
+    "@docintel/database": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "@types/pdf-parse": "^1.1.4"
+  }
+}
